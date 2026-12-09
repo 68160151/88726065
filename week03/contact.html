@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ติดต่อเรา</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            line-height: 1.5;
+        }
+
+        header,
+        main,
+        footer {
+            max-width: 560px;
+        }
+
+        fieldset {
+            max-width: 500px;
+            padding: 20px;
+        }
+
+        .form-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin: 0 0 12px 0;
+        }
+
+        .form-row label {
+            width: 120px;
+            flex-shrink: 0;
+            padding-top: 4px;
+        }
+
+        .form-row input,
+        .form-row textarea {
+            width: 250px;
+            max-width: 100%;
+            padding: 4px;
+            box-sizing: border-box;
+        }
+
+        .form-row select {
+            width: 150px;
+            max-width: 100%;
+            padding: 4px;
+        }
+
+        .form-actions {
+            margin: 10px 0 0 132px;
+        }
+
+        .form-actions button {
+            padding: 6px 14px;
+            margin-right: 8px;
+            cursor: pointer;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin-top: 12px;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        th,
+        td {
+            border: 1px solid #999;
+            padding: 6px 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>พอร์ตโฟลิโอของฉัน</h1>
+        <nav>
+            <a href="index.html">หน้าแรก</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>ติดต่อเรา</h1>
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>แบบฟอร์มติดต่อ</legend>
+
+                    <p class="form-row">
+                        <label for="name">ชื่อ</label>
+                        <input type="text" id="name" name="name" required />
+                    </p>
+
+                    <p class="form-row">
+                        <label for="email">อีเมล</label>
+                        <input type="email" id="email" name="email" required />
+                    </p>
+
+                    <p class="form-row">
+                        <label for="topic">หัวข้อ</label>
+                        <select id="topic" name="topic">
+                            <option value="question">สอบถามทั่วไป</option>
+                            <option value="complaint">แจ้งปัญหา</option>
+                        </select>
+                    </p>
+
+                    <p class="form-row">
+                        <label for="phone">เบอร์โทรศัพท์</label>
+                        <input type="tel" id="phone" name="phone" placeholder="0812345678" pattern="0[0-9]{9}"
+                            maxlength="10" required />
+                    </p>
+
+                    <p class="form-row">
+                        <label for="message">ข้อความ</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </p>
+
+                    <p class="form-actions">
+                        <button type="submit">ส่งข้อความ</button>
+                        <button type="button" aria-label="ปิดแบบฟอร์มติดต่อ">&times;</button>
+                    </p>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2569 นพรุจ ศรีแสงทอง</p>
+    </footer>
+</body>
+
+</html>
